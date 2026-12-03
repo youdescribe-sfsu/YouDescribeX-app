@@ -28,7 +28,7 @@ const YTInfoCard = ({
         </div>
         <div id="video-likes" className="video-likes">
           <span style={{ paddingRight: '16px' }}>
-            <i className="fa fa-thumbs-o-up" aria-hidden="true" /> {videoLikes}
+            <i className="fa-regular fa-thumbs-up" aria-hidden="true" /> {videoLikes}
           </span>
         </div>
       </div>
